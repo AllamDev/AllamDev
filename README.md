@@ -1,29 +1,78 @@
-# Kareem Allam
+<div align="center">
 
-**Mobile software & GSM specialist · Founder of [GSM Yard](https://gsmyard.com)**
+<img src="./assets/banner.svg" alt="Kareem Allam — Mobile Software & GSM Specialist, Founder of GSM Yard" width="100%" />
 
-Based in Damietta, Egypt. I build native phone-service tools and web platforms for the mobile repair and unlocking industry.
+<br/>
 
-## What I build
+<a href="https://gsmyard.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=780&lines=Mobile+Software+%26+GSM+Specialist;Founder+of+GSM+Yard;Building+native+phone-service+tools+in+C%2B%2B;Laravel+%2B+React+web+platforms" alt="Mobile Software and GSM Specialist; Founder of GSM Yard; Building native phone-service tools in C++; Laravel and React web platforms" />
+</a>
 
-- **Native Windows phone-service tools** in modern C++ — fast, offline-first service applications for professional technicians.
-- **Chipset protocol engines** covering MediaTek, Qualcomm, Unisoc, Samsung, HiSilicon and Apple platforms.
-- **[GSM Yard](https://gsmyard.com)** — a GSM services platform for phone unlocking, tool activations/credits and schematics.
-- **iOS store and signing platform** for app distribution workflows.
-- **Web applications** with Laravel on the backend and React on the frontend.
+<br/>
 
-## Tech stack
+<a href="https://gsmyard.com"><img src="https://img.shields.io/badge/GSM%20Yard-gsmyard.com-00B7FF?style=for-the-badge&labelColor=0A1B3D" alt="GSM Yard — gsmyard.com" /></a>
+<a href="https://kareemallam.dev"><img src="https://img.shields.io/badge/Website-kareemallam.dev-2F7BFF?style=for-the-badge&labelColor=0A1B3D" alt="Website — kareemallam.dev" /></a>
+<a href="https://twitter.com/Kareem__Allam"><img src="https://img.shields.io/badge/X-%40Kareem__Allam-0A1B3D?style=for-the-badge&logo=x&logoColor=00D4FF" alt="X — @Kareem__Allam" /></a>
+<img src="https://img.shields.io/badge/Damietta%2C%20Egypt-0A1B3D?style=for-the-badge&logo=googlemaps&logoColor=00D4FF" alt="Damietta, Egypt" />
 
-`C++20` · `Win32 / Direct2D` · `PHP / Laravel` · `React` · `TypeScript` · `MariaDB / MySQL` · `Redis`
+</div>
 
-## Featured work
+---
 
-- **[GSM Yard](https://gsmyard.com)** — phone-unlocking services, tool activations/credits and schematics for GSM professionals.
+## 👋 About
 
-Most of my phone-service tooling is developed in private repositories; public repositories here are mainly forks and references I work with.
+I'm **Kareem Allam**, a mobile software & GSM specialist based in **Damietta, Egypt**, and the founder of **[GSM Yard](https://gsmyard.com)**. I build native phone-service tools and web platforms for the mobile repair and unlocking industry — from low-level chipset protocols to production storefronts used by technicians.
 
-## Connect
+## 🛠️ What I build
 
-- Website: [kareemallam.dev](https://kareemallam.dev)
-- GSM Yard: [gsmyard.com](https://gsmyard.com)
-- X: [@Kareem__Allam](https://twitter.com/Kareem__Allam)
+| | |
+|---|---|
+| 🖥️ **Native phone-service tools** | Fast, offline-first Windows service applications in modern **C++20** with **Win32 / Direct2D**. |
+| 🔌 **Chipset protocol engines** | Low-level device communication across **MediaTek, Qualcomm, Unisoc, Samsung, HiSilicon/Kirin and Apple** platforms. |
+| 🏪 **[GSM Yard](https://gsmyard.com)** | GSM services platform for phone unlocking, tool activations/credits and schematics. |
+| 🍎 **iOS store & signing platform** | App distribution and signing workflows for iOS. |
+| 🌐 **Web platforms** | Production web applications with **Laravel** on the backend and **React + TypeScript** on the frontend. |
+
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,php,laravel,react,ts,js,mysql&theme=dark" alt="C++, PHP, Laravel, React, TypeScript, JavaScript, MySQL" />
+<br/>
+<img src="https://skillicons.dev/icons?i=redis,git,githubactions,windows,linux,android,apple&theme=dark" alt="Redis, Git, GitHub Actions, Windows, Linux, Android, Apple" />
+
+</div>
+
+## ⭐ Featured work
+
+- 🏪 **[GSM Yard — gsmyard.com](https://gsmyard.com)** — phone-unlocking services, tool activations/credits and schematics for GSM professionals.
+- 🌐 **[kareemallam.dev](https://kareemallam.dev)** — personal website and portfolio.
+- 📚 **[Starred repositories, organized by category](https://github.com/AllamDev?tab=stars)** — GSM/mobile tools, EDL & flashing, iOS, web development, security and automation references I work with.
+
+> Most of my phone-service tooling is developed in private repositories; public repositories here are mainly forks and references.
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AllamDev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A1B3D&title_color=00D4FF&icon_color=00D4FF" alt="Kareem Allam's GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=AllamDev&theme=tokyonight&hide_border=true&background=0A1B3D&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Kareem Allam's contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Let's connect** · [GSM Yard](https://gsmyard.com) · [kareemallam.dev](https://kareemallam.dev) · [X @Kareem__Allam](https://twitter.com/Kareem__Allam)
+
+<sub>Building tools for the people who bring phones back to life. 🔧📱</sub>
+
+</div>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/AllamDev/AllamDev/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+
+</div>
+
