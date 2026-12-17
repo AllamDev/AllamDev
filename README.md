@@ -87,31 +87,6 @@ I'm **Kareem Allam**, a mobile software & GSM specialist based in **Damietta, Eg
 
 </div>
 
-## 🔭 Currently building / focused on
-
-- Native Windows phone-service tools in C++20 with chipset protocol engines.
-- GSM Yard services, activations/credits and schematics platform.
-- iOS store & signing workflows, plus Laravel + React web platforms.
-
-## 🧭 Ecosystem at a glance
-
-```mermaid
-flowchart LR
-    A[GSM Yard store] --> B[Unlocking services]
-    A --> C[Tool activations & credits]
-    A --> D[Schematics]
-    E[Native C++ phone-service tools] --> F[Chipset protocol engines]
-    F --> F1[MediaTek]
-    F --> F2[Qualcomm]
-    F --> F3[Unisoc]
-    F --> F4[Samsung]
-    F --> F5[HiSilicon / Kirin]
-    F --> F6[Apple]
-    G[iOS store & signing platform] --> H[IPA signing & distribution]
-    I[Laravel + React web platforms] --> A
-    I --> G
-```
-
 <details>
 <summary><b>More about my work</b></summary>
 <br/>
