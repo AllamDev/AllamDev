@@ -76,3 +76,54 @@ I'm **Kareem Allam**, a mobile software & GSM specialist based in **Damietta, Eg
 
 </div>
 
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=AllamDev&label=Profile%20views&color=00B7FF&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/AllamDev?tab=followers"><img src="https://img.shields.io/github/followers/AllamDev?style=for-the-badge&color=0A1B3D&labelColor=0A1B3D&logo=github&logoColor=00D4FF" alt="GitHub followers" /></a>
+<a href="https://github.com/AllamDev?tab=stars"><img src="https://img.shields.io/badge/Starred%20repos-204-00B7FF?style=for-the-badge&labelColor=0A1B3D" alt="Starred repositories" /></a>
+
+**English** · [العربية](./README.ar.md)
+
+</div>
+
+## 🔭 Currently building / focused on
+
+- Native Windows phone-service tools in C++20 with chipset protocol engines.
+- GSM Yard services, activations/credits and schematics platform.
+- iOS store & signing workflows, plus Laravel + React web platforms.
+
+## 🧭 Ecosystem at a glance
+
+```mermaid
+flowchart LR
+    A[GSM Yard store] --> B[Unlocking services]
+    A --> C[Tool activations & credits]
+    A --> D[Schematics]
+    E[Native C++ phone-service tools] --> F[Chipset protocol engines]
+    F --> F1[MediaTek]
+    F --> F2[Qualcomm]
+    F --> F3[Unisoc]
+    F --> F4[Samsung]
+    F --> F5[HiSilicon / Kirin]
+    F --> F6[Apple]
+    G[iOS store & signing platform] --> H[IPA signing & distribution]
+    I[Laravel + React web platforms] --> A
+    I --> G
+```
+
+## 📚 Curated Star Lists
+
+Browse my precisely categorized starred repositories:
+
+[MediaTek / MTK](https://github.com/stars/AllamDev/lists/mediatek-mtk) · [Qualcomm / EDL & Firehose](https://github.com/stars/AllamDev/lists/qualcomm-edl-firehose) · [Unisoc / Spreadtrum](https://github.com/stars/AllamDev/lists/unisoc-spreadtrum) · [Samsung Firmware, Odin & AT](https://github.com/stars/AllamDev/lists/samsung-firmware-odin-at) · [HiSilicon / Kirin & Huawei](https://github.com/stars/AllamDev/lists/hisilicon-kirin-huawei) · [Apple / iOS Service Tools](https://github.com/stars/AllamDev/lists/apple-ios-service-tools) · [iOS Signing & Sideloading](https://github.com/stars/AllamDev/lists/ios-signing-sideloading) · [Reverse Engineering & Security](https://github.com/stars/AllamDev/lists/reverse-engineering-security) · [All lists](https://github.com/AllamDev?tab=stars)
+
+<details>
+<summary><b>More about my work</b></summary>
+<br/>
+
+I work at the intersection of low-level device protocols and production web platforms: chipset communication, flashing and service workflows on one side, and the storefronts, credits systems and signing pipelines that technicians use every day on the other. Most tooling is developed privately; this profile curates the public references, forks and platforms around that work.
+
+</details>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
