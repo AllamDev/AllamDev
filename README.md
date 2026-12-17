@@ -81,7 +81,7 @@ I'm **Kareem Allam**, a mobile software & GSM specialist based in **Damietta, Eg
 
 <img src="https://komarev.com/ghpvc/?username=AllamDev&label=Profile%20views&color=00B7FF&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/AllamDev?tab=followers"><img src="https://img.shields.io/github/followers/AllamDev?style=for-the-badge&color=0A1B3D&labelColor=0A1B3D&logo=github&logoColor=00D4FF" alt="GitHub followers" /></a>
-<a href="https://github.com/AllamDev?tab=stars"><img src="https://img.shields.io/badge/Starred%20repos-204-00B7FF?style=for-the-badge&labelColor=0A1B3D" alt="Starred repositories" /></a>
+<a href="https://github.com/AllamDev?tab=stars"><img src="https://img.shields.io/badge/Starred%20repos-240-00B7FF?style=for-the-badge&labelColor=0A1B3D" alt="Starred repositories" /></a>
 
 **English** · [العربية](./README.ar.md)
 
@@ -114,26 +114,26 @@ flowchart LR
 
 ## 📚 Curated Star Lists
 
-204 starred repositories, classified precisely into 24 lists — by chipset, protocol and exact purpose:
+240 starred repositories, classified precisely into 24 lists — by chipset, protocol and exact purpose:
 
 | List | Repos |
 |---|---:|
-| [01 🔧 MediaTek / MTK](https://github.com/stars/AllamDev/lists/01-mediatek-mtk) | 1 |
-| [02 🔥 Qualcomm / EDL & Firehose](https://github.com/stars/AllamDev/lists/02-qualcomm-edl-firehose) | 3 |
-| [03 ⚙️ Unisoc / Spreadtrum](https://github.com/stars/AllamDev/lists/03-unisoc-spreadtrum) | 3 |
-| [04 📱 Samsung Firmware, Odin & AT](https://github.com/stars/AllamDev/lists/04-samsung-firmware-odin-at) | 10 |
-| [05 🐉 HiSilicon / Kirin & Huawei](https://github.com/stars/AllamDev/lists/05-hisilicon-kirin-huawei) | 3 |
+| [01 🔧 MediaTek / MTK](https://github.com/stars/AllamDev/lists/01-mediatek-mtk) | 7 |
+| [02 🔥 Qualcomm / EDL & Firehose](https://github.com/stars/AllamDev/lists/02-qualcomm-edl-firehose) | 7 |
+| [03 ⚙️ Unisoc / Spreadtrum](https://github.com/stars/AllamDev/lists/03-unisoc-spreadtrum) | 8 |
+| [04 📱 Samsung Firmware, Odin & AT](https://github.com/stars/AllamDev/lists/04-samsung-firmware-odin-at) | 14 |
+| [05 🐉 HiSilicon / Kirin & Huawei](https://github.com/stars/AllamDev/lists/05-hisilicon-kirin-huawei) | 5 |
 | [06 🍎 iCloud, FMI & Ramdisk](https://github.com/stars/AllamDev/lists/06-icloud-fmi-ramdisk) | 22 |
 | [07 🍏 Apple Protocols, GSX & Devices](https://github.com/stars/AllamDev/lists/07-apple-protocols-gsx-devices) | 10 |
 | [08 ✍️ iOS Signing & Sideloading](https://github.com/stars/AllamDev/lists/08-ios-signing-sideloading) | 5 |
 | [09 🧩 iOS Tweaks & Jailbreak](https://github.com/stars/AllamDev/lists/09-ios-tweaks-jailbreak) | 13 |
-| [10 🔓 Android Flashing, Unlock & FRP](https://github.com/stars/AllamDev/lists/10-android-flashing-unlock-frp) | 6 |
+| [10 🔓 Android Flashing, Unlock & FRP](https://github.com/stars/AllamDev/lists/10-android-flashing-unlock-frp) | 8 |
 | [11 📦 OPlus / OnePlus Firmware & OTA](https://github.com/stars/AllamDev/lists/11-oplus-oneplus-firmware-ota) | 9 |
 | [12 🤖 Android ROM, Treble & Firmware Tools](https://github.com/stars/AllamDev/lists/12-android-rom-treble-firmware-tools) | 6 |
 | [13 🗂️ Firmware & File Formats](https://github.com/stars/AllamDev/lists/13-firmware-file-formats) | 8 |
 | [14 📡 GSM Services, IMEI & Credits](https://github.com/stars/AllamDev/lists/14-gsm-services-imei-credits) | 4 |
 | [15 🛡️ Web Security & Pentesting](https://github.com/stars/AllamDev/lists/15-web-security-pentesting) | 16 |
-| [16 🔬 Exploits, CVE & Reverse Engineering](https://github.com/stars/AllamDev/lists/16-exploits-cve-reverse-engineering) | 13 |
+| [16 🔬 Exploits, CVE & Reverse Engineering](https://github.com/stars/AllamDev/lists/16-exploits-cve-reverse-engineering) | 26 |
 | [17 🖥️ Desktop Apps & UI Toolkits](https://github.com/stars/AllamDev/lists/17-desktop-apps-ui-toolkits) | 14 |
 | [18 🐘 PHP, Laravel & Web Apps](https://github.com/stars/AllamDev/lists/18-php-laravel-web-apps) | 12 |
 | [19 ⚛️ React, Frontend & Admin UI](https://github.com/stars/AllamDev/lists/19-react-frontend-admin-ui) | 3 |
