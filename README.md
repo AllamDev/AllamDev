@@ -81,7 +81,7 @@ I'm **Kareem Allam**, a mobile software & GSM specialist based in **Damietta, Eg
 
 <img src="https://komarev.com/ghpvc/?username=AllamDev&label=Profile%20views&color=00B7FF&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/AllamDev?tab=followers"><img src="https://img.shields.io/github/followers/AllamDev?style=for-the-badge&color=0A1B3D&labelColor=0A1B3D&logo=github&logoColor=00D4FF" alt="GitHub followers" /></a>
-<a href="https://github.com/AllamDev?tab=stars"><img src="https://img.shields.io/badge/Starred%20repos-269-00B7FF?style=for-the-badge&labelColor=0A1B3D" alt="Starred repositories" /></a>
+<a href="https://github.com/AllamDev?tab=stars"><img src="https://img.shields.io/badge/Starred%20repos-270-00B7FF?style=for-the-badge&labelColor=0A1B3D" alt="Starred repositories" /></a>
 
 **English** · [العربية](./README.ar.md)
 
@@ -114,7 +114,7 @@ flowchart LR
 
 ## 📚 Curated Star Lists
 
-269 starred repositories, classified precisely into 24 lists — by chipset, protocol and exact purpose:
+270 starred repositories, classified precisely into 24 lists — by chipset, protocol and exact purpose:
 
 | List | Repos |
 |---|---:|
@@ -123,7 +123,7 @@ flowchart LR
 | [03 ⚙️ Unisoc / Spreadtrum](https://github.com/stars/AllamDev/lists/03-unisoc-spreadtrum) | 8 |
 | [04 📱 Samsung Firmware, Odin & AT](https://github.com/stars/AllamDev/lists/04-samsung-firmware-odin-at) | 14 |
 | [05 🐉 HiSilicon / Kirin & Huawei](https://github.com/stars/AllamDev/lists/05-hisilicon-kirin-huawei) | 18 |
-| [06 🍎 iCloud, FMI & Ramdisk](https://github.com/stars/AllamDev/lists/06-icloud-fmi-ramdisk) | 38 |
+| [06 🍎 iCloud, FMI & Ramdisk](https://github.com/stars/AllamDev/lists/06-icloud-fmi-ramdisk) | 39 |
 | [07 🍏 Apple Protocols, GSX & Devices](https://github.com/stars/AllamDev/lists/07-apple-protocols-gsx-devices) | 10 |
 | [08 ✍️ iOS Signing & Sideloading](https://github.com/stars/AllamDev/lists/08-ios-signing-sideloading) | 5 |
 | [09 🧩 iOS Tweaks & Jailbreak](https://github.com/stars/AllamDev/lists/09-ios-tweaks-jailbreak) | 13 |
