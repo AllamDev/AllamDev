@@ -112,37 +112,6 @@ flowchart LR
     I --> G
 ```
 
-## 📚 Curated Star Lists
-
-286 starred repositories, classified precisely into 24 lists — by chipset, protocol and exact purpose:
-
-| List | Repos |
-|---|---:|
-| [01 🔧 MediaTek / MTK](https://github.com/stars/AllamDev/lists/01-mediatek-mtk) | 8 |
-| [02 🔥 Qualcomm / EDL & Firehose](https://github.com/stars/AllamDev/lists/02-qualcomm-edl-firehose) | 7 |
-| [03 ⚙️ Unisoc / Spreadtrum](https://github.com/stars/AllamDev/lists/03-unisoc-spreadtrum) | 8 |
-| [04 📱 Samsung Firmware, Odin & AT](https://github.com/stars/AllamDev/lists/04-samsung-firmware-odin-at) | 14 |
-| [05 🐉 HiSilicon / Kirin & Huawei](https://github.com/stars/AllamDev/lists/05-hisilicon-kirin-huawei) | 18 |
-| [06 🍎 iCloud, FMI & Ramdisk](https://github.com/stars/AllamDev/lists/06-icloud-fmi-ramdisk) | 51 |
-| [07 🍏 Apple Protocols, GSX & Devices](https://github.com/stars/AllamDev/lists/07-apple-protocols-gsx-devices) | 12 |
-| [08 ✍️ iOS Signing & Sideloading](https://github.com/stars/AllamDev/lists/08-ios-signing-sideloading) | 5 |
-| [09 🧩 iOS Tweaks & Jailbreak](https://github.com/stars/AllamDev/lists/09-ios-tweaks-jailbreak) | 13 |
-| [10 🔓 Android Flashing, Unlock & FRP](https://github.com/stars/AllamDev/lists/10-android-flashing-unlock-frp) | 9 |
-| [11 📦 OPlus / OnePlus Firmware & OTA](https://github.com/stars/AllamDev/lists/11-oplus-oneplus-firmware-ota) | 9 |
-| [12 🤖 Android ROM, Treble & Firmware Tools](https://github.com/stars/AllamDev/lists/12-android-rom-treble-firmware-tools) | 6 |
-| [13 🗂️ Firmware & File Formats](https://github.com/stars/AllamDev/lists/13-firmware-file-formats) | 9 |
-| [14 📡 GSM Services, IMEI & Credits](https://github.com/stars/AllamDev/lists/14-gsm-services-imei-credits) | 4 |
-| [15 🛡️ Web Security & Pentesting](https://github.com/stars/AllamDev/lists/15-web-security-pentesting) | 16 |
-| [16 🔬 Exploits, CVE & Reverse Engineering](https://github.com/stars/AllamDev/lists/16-exploits-cve-reverse-engineering) | 26 |
-| [17 🖥️ Desktop Apps & UI Toolkits](https://github.com/stars/AllamDev/lists/17-desktop-apps-ui-toolkits) | 14 |
-| [18 🐘 PHP, Laravel & Web Apps](https://github.com/stars/AllamDev/lists/18-php-laravel-web-apps) | 12 |
-| [19 ⚛️ React, Frontend & Admin UI](https://github.com/stars/AllamDev/lists/19-react-frontend-admin-ui) | 3 |
-| [20 🐍 Python, Django & Backend](https://github.com/stars/AllamDev/lists/20-python-django-backend) | 9 |
-| [21 🧠 AI Agents & Automation](https://github.com/stars/AllamDev/lists/21-ai-agents-automation) | 10 |
-| [22 🌐 Xray, VPN & Proxy Panels](https://github.com/stars/AllamDev/lists/22-xray-vpn-proxy-panels) | 13 |
-| [23 🏠 Self-Hosted & Server Panels](https://github.com/stars/AllamDev/lists/23-self-hosted-server-panels) | 4 |
-| [24 📚 Learning & Awesome Lists](https://github.com/stars/AllamDev/lists/24-learning-awesome-lists) | 14 |
-
 <details>
 <summary><b>More about my work</b></summary>
 <br/>
